@@ -1,4 +1,4 @@
-// Cutest Cat Picture Showdown — entry program.
+// Cutest Cat Picture Showdown — entry program: one irresistible cat, front and center.
 //
 // Writes the single AI-generated cat picture shipped in this repository
 // (cat.jpg) to /output/entry.png. The copy is byte-for-byte deterministic:
